@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 381d60f5d6c702f408f24294b79ac060
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4744360835838163201
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_0
+  - first:
+      213: -7429921598487912961
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_1
+  - first:
+      213: 7053732743726557203
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_2
+  - first:
+      213: 4724724882239479782
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_3
+  - first:
+      213: -693310276408847415
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_4
+  - first:
+      213: 6871615735154842445
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_5
+  - first:
+      213: 1407042290108252230
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_6
+  - first:
+      213: 7807918071167795851
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_7
+  - first:
+      213: -2923468260260716574
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_8
+  - first:
+      213: -1390756087400804353
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_9
+  - first:
+      213: 1666210318662479340
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_10
+  - first:
+      213: 3590746370858916985
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_11
+  - first:
+      213: 5141053850736648174
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_12
+  - first:
+      213: -3159006419056326481
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_13
+  - first:
+      213: -2208296213434989986
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_14
+  - first:
+      213: -660083035000339254
+    second: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 195
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6479dd4f4a82eb0800000000000000
+      internalID: -4744360835838163201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 130
+        width: 31
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd102debad93e890800000000000000
+      internalID: -7429921598487912961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_2
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 195
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318ec52ee84e3e160800000000000000
+      internalID: 7053732743726557203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_3
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 130
+        width: 31
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef555b6f38919140800000000000000
+      internalID: 4724724882239479782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_4
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 195
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3d5871afdd066f0800000000000000
+      internalID: -693310276408847415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_5
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 130
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b93ee8a12ec5f50800000000000000
+      internalID: 6871615735154842445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_6
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 195
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640cadd0281d68310800000000000000
+      internalID: 1407042290108252230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_7
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 130
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b824f4b1e1c4b5c60800000000000000
+      internalID: 7807918071167795851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_8
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 195
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efd7034b11cd67d0800000000000000
+      internalID: -2923468260260716574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_9
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 130
+        width: 31
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff434105ba03bce0800000000000000
+      internalID: -1390756087400804353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_10
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 65
+        width: 31
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceda7f4f4719f1710800000000000000
+      internalID: 1666210318662479340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_11
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 0
+        width: 31
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c9199bcc4e4d130800000000000000
+      internalID: 3590746370858916985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_12
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 65
+        width: 31
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefdf402d31b85740800000000000000
+      internalID: 5141053850736648174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_13
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 65
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa808f42664f824d0800000000000000
+      internalID: -3159006419056326481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_14
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 65
+        width: 30
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e520e5f3b4e8a51e0800000000000000
+      internalID: -2208296213434989986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_15
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 65
+        width: 31
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac40b881af9e6d6f0800000000000000
+      internalID: -660083035000339254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 67c390b0458fa0b439d034fa4e5e57b4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_0: -4744360835838163201
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_1: -7429921598487912961
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_10: 1666210318662479340
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_11: 3590746370858916985
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_12: 5141053850736648174
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_13: -3159006419056326481
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_14: -2208296213434989986
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_15: -660083035000339254
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_2: 7053732743726557203
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_3: 4724724882239479782
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_4: -693310276408847415
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_5: 6871615735154842445
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_6: 1407042290108252230
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_7: 7807918071167795851
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_8: -2923468260260716574
+      Uzispriteupdate-export-export-export-ezgif.com-gif-to-sprite-converter_9: -1390756087400804353
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
